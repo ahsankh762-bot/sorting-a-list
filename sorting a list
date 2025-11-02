@@ -1,0 +1,14 @@
+# Program to sort a list and find its length
+
+# Create a list
+numbers = [10, 5, 8, 3, 12, 7]
+
+# Sort the list in ascending order
+numbers.sort()
+
+# Find the length of the list
+length = len(numbers)
+
+# Display results
+print("Sorted list:", numbers)
+print("Length of list:", length)
